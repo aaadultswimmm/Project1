@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8"> <!-- Кодировка страницы -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Адаптивность для мобильных устройств -->
+    <link rel="preload"
+        href="./fonts/roboto-v51-cyrillic_latin-regular.woff2"
+        as="font"
+        type="font/woff2"
+        crossorigin> <!-- заранее загружает основной шрифт Roboto -->
+    <link rel="stylesheet" href="css/normalize.css"> <!-- Сброс стилей для кроссбраузерности -->
+    <link rel="stylesheet" href="css/reset.css"> <!-- Дополнительный сброс стилей -->
+    <link rel="stylesheet" href="css/style.css"> <!-- Основные стили страницы -->
+    <title>Bakery - Свежий хлеб и выпечка каждый день</title>
+    <meta name="description" content="Свежая выпечка каждый день: ароматный хлеб, десерты и домашний уют в каждом кусочке.">
+    <meta name="keywords" content="пекарня, свежий хлеб, выпечка, торты, печенье, десерты">
+    <meta name="author" content="adultswim"> <!-- Автор страницы -->
+</head>
+
+<body>
+    <header>
+        <img src="icons/01-Logo.svg" alt="Логотип пекарни с изображением хлеба"> <!-- Логотип пекарни -->
+    </header>
+    <nav id="main-menu" class="main-menu" aria-label="Главное меню">
+        <ul>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#news">Новости</a></li>
+            <li><a href="#menu">Меню</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero" id="about" aria-labelledby="hero-title">
+            <div class="overlay-box">
+                <div class="overlay-text-box">
+                    <h3 id="hero-title">Специальный заказ</h3>
+                    <p id="hero-text">
+                        Мы готовим свежую выпечку для семейных завтраков, уютных встреч и праздничных событий.
+                        Подберем хлеб, десерты и фирменные булочки под ваш вкус, а также оформим индивидуальный
+                        заказ для дня рождения, офиса или важного повода.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="logo-section" id="news" aria-label="Преимущества пекарни">
+            <div class="logo-row">
+                <img src="icons/icon01.svg" alt="Иконка сладкой выпечки">
+                <img src="icons/icon02.svg" alt="Иконка тортов и десертов">
+                <img src="icons/icon03.svg" alt="Иконка ремесленной пекарни">
+            </div>
+        </section>
+
+        <section class="text-order-map" id="menu" aria-labelledby="menu-title">
+            <div class="text-box">
+                <h1 id="menu-title">Выпечка - <span class="highlight">это</span> вкусно</h1>
+                <p id="order-text"></p>
+            </div>
+
+            <button class="order-btn" id="orderBtn" type="button">Заказать</button>
+
+            <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+                <div class="modal-content">
+                    <span id="closeModal" class="close" aria-label="Закрыть">&times;</span>
+                    <h2 id="modal-title">Спасибо за заказ!</h2>
+                    <p>Мы свяжемся с вами в ближайшее время.</p>
+                </div>
+            </div>
+
+            <div class="map-block" id="contacts">
+                <iframe
+                    src="https://yandex.ru/map-widget/v1/?ll=37.632693%2C55.871613&utm_campaign=desktop&utm_medium=search&utm_source=maps&z=19.07"
+                    title="Карта с адресом пекарни"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <hr class="divider">
+
+    <footer class="footer-menu">
+        <nav id="footer-menu" aria-label="Меню в подвале"></nav>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
